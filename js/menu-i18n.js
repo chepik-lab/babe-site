@@ -71,7 +71,6 @@
       zh: "奶渣饼配香草奶油与自制果酱",
     },
     "bf-tartare-toast": { en: "Tartare toast", zh: "鞑靼吐司" },
-    "bf-eel": { en: "Eel / stracciatella toast", zh: "鳗鱼 / 斯特拉奇泰拉吐司" },
     "bf-chorizo": { en: "Chorizo sandwich", zh: "西班牙香肠三明治" },
     "bf-french": {
       en: "French toast with vanilla cream and currant",
@@ -101,15 +100,10 @@
       zh: "红薯条配拉布尼",
       desc: { en: "200 g", zh: "200 克" },
     },
-    "ev-bolognese": {
-      en: "Bolognese toast",
-      zh: "肉酱吐司",
-      desc: { en: "170 g", zh: "170 克" },
-    },
     "ev-croquettes": {
       en: "Chorizo croquettes",
       zh: "西班牙香肠可乐饼",
-      desc: { en: "230 g", zh: "230 克" },
+      desc: { en: "290 g", zh: "290 克" },
     },
     "ev-pepper": {
       en: "Warm pepper with tonnato sauce",
@@ -156,11 +150,6 @@
       zh: "芝士汉堡",
       desc: { en: "380 g", zh: "380 克" },
     },
-    "ev-sando": {
-      en: "Chicken thigh sando",
-      zh: "鸡腿三明治",
-      desc: { en: "380 g", zh: "380 克" },
-    },
     "ev-classic": {
       en: "Chicken sandwich Classic",
       zh: "经典鸡肉三明治",
@@ -176,11 +165,6 @@
       zh: "冬阴功鲜虾意大利团子",
       desc: { en: "340 g", zh: "340 克" },
     },
-    "ev-steak": {
-      en: "Steak with French butter and fries",
-      zh: "牛排配法式黄油与薯条",
-      desc: { en: "260 g", zh: "260 克" },
-    },
     "ev-steak-pepper": {
       en: "Steak with pepper sauce",
       zh: "胡椒汁牛排",
@@ -191,27 +175,21 @@
       zh: "三文鱼、芦笋、萝卜",
       desc: { en: "330 g", zh: "330 克" },
     },
-    "ev-cheesecake": {
-      en: "Cheesecake",
-      zh: "芝士蛋糕",
+    "ev-carrot-cake": {
+      en: "Carrot cake with vanilla cream",
+      zh: "胡萝卜蛋糕配香草奶油",
       desc: { en: "200 g", zh: "200 克" },
     },
     "ev-fondant": {
       en: "Fondant, porcini ice cream",
       zh: "熔岩蛋糕配牛肝菌冰淇淋",
-      desc: { en: "220 g", zh: "220 克" },
+      desc: { en: "120 g", zh: "120 克" },
     },
     "ev-donuts": {
       en: "Cottage cheese donuts with boiled condensed milk cream",
       zh: "奶渣甜甜圈配炼乳奶油",
       desc: { en: "220 g", zh: "220 克" },
     },
-    "ev-chowder": {
-      en: "Chowder with bacon and jalapeño",
-      zh: "培根哈拉佩尼奥浓汤",
-      desc: { en: "320 g", zh: "320 克" },
-    },
-
     "cock-gin-fiz": {
       desc: {
         en: "sparkling with gin, basil and cucumber",
