@@ -98,7 +98,6 @@ window.BABE_MENU = {
               price: 12,
             },
             { id: "bf-tartare-toast", name: "Тост тар-тар", price: 21 },
-            { id: "bf-eel", name: "Тост угорь / страчателла", price: 24 },
             { id: "bf-chorizo", name: "Сэндвич с чоризо", price: 24 },
           ],
         },
@@ -114,7 +113,7 @@ window.BABE_MENU = {
             {
               id: "bf-donuts",
               name: "Творожные пончики с кремом из варёной сгущёнки",
-              price: 17,
+              price: 18,
             },
             {
               id: "bf-pancakes-ganache",
@@ -137,9 +136,8 @@ window.BABE_MENU = {
           items: [
             { id: "ev-bread", name: "Хлеб и взбитое масло", price: 10, desc: "200 г" },
             { id: "ev-hummus", name: "Хумус с овощами", price: 18, desc: "165 г" },
-            { id: "ev-batat", name: "Батат фри с Лабне", price: 18, desc: "200 г" },
-            { id: "ev-bolognese", name: "Тост Болоньезе", price: 18, desc: "170 г" },
-            { id: "ev-croquettes", name: "Крокеты чоризо", price: 25, desc: "230 г" },
+            { id: "ev-batat", name: "Батат фри с Лабне", price: 19, desc: "200 г" },
+            { id: "ev-croquettes", name: "Крокеты чоризо", price: 26, desc: "290 г" },
             {
               id: "ev-pepper",
               name: "Тёплый перец с соусом тоннато",
@@ -147,7 +145,7 @@ window.BABE_MENU = {
               desc: "180 г",
             },
             { id: "ev-carpaccio", name: "Карпаччо из говядины", price: 27, desc: "210 г" },
-            { id: "ev-tartare", name: "Пряный тартар из говядины", price: 30, desc: "240 г" },
+            { id: "ev-tartare", name: "Пряный тартар из говядины", price: 31, desc: "240 г" },
             { id: "ev-wine-mini", name: "Винная Mini", price: 29, desc: "250 г" },
           ],
         },
@@ -155,9 +153,9 @@ window.BABE_MENU = {
           id: "ev-salads",
           title: "Салаты",
           items: [
-            { id: "ev-caesar-chicken", name: "Цезарь с цыплёнком", price: 25, desc: "250 г" },
+            { id: "ev-caesar-chicken", name: "Цезарь с цыплёнком", price: 26, desc: "250 г" },
             { id: "ev-caesar-salmon", name: "Цезарь с лососем", price: 28, desc: "250 г" },
-            { id: "ev-beef-salad", name: "Салат с тёплой говядиной", price: 38, desc: "360 г" },
+            { id: "ev-beef-salad", name: "Салат с тёплой говядиной", price: 39, desc: "360 г" },
             {
               id: "ev-shrimp-salad",
               name: "Салат с креветками в медово-горчичном соусе",
@@ -170,23 +168,16 @@ window.BABE_MENU = {
           id: "ev-hot",
           title: "Горячее",
           items: [
-            { id: "ev-burger", name: "Чизбургер", price: 33, desc: "380 г" },
-            { id: "ev-sando", name: "Сандо с куриным бедром", price: 29, desc: "380 г" },
+            { id: "ev-burger", name: "Чизбургер", price: 34, desc: "380 г" },
             { id: "ev-classic", name: "Сэндвич с цыплёнком Classic", price: 32, desc: "320 г" },
             {
               id: "ev-schnitzel",
               name: "Шницель Мельт & Крисп",
-              price: 32,
+              price: 33,
               desc: "420 г",
             },
-            { id: "ev-gnocchi", name: "Ньокки с креветками том-ям", price: 31, desc: "340 г" },
-            {
-              id: "ev-steak",
-              name: "Стейк с французским маслом и фри",
-              price: 47,
-              desc: "260 г",
-            },
-            { id: "ev-steak-pepper", name: "Стейк с перечным соусом", price: 50, desc: "350 г" },
+            { id: "ev-gnocchi", name: "Ньокки с креветками том-ям", price: 32, desc: "340 г" },
+            { id: "ev-steak-pepper", name: "Стейк с перечным соусом", price: 51, desc: "350 г" },
             { id: "ev-salmon", name: "Лосось, спаржа, редис", price: 45, desc: "330 г" },
           ],
         },
@@ -194,30 +185,23 @@ window.BABE_MENU = {
           id: "ev-desserts",
           title: "Десерты",
           items: [
-            { id: "ev-cheesecake", name: "Чизкейк", price: 20, desc: "200 г" },
+            {
+              id: "ev-carrot-cake",
+              name: "Морковный торт с ванильным кремом",
+              price: 20,
+              desc: "200 г",
+            },
             {
               id: "ev-fondant",
               name: "Фондан, мороженое из белых грибов",
               price: 23,
-              desc: "220 г",
+              desc: "120 г",
             },
             {
               id: "ev-donuts",
               name: "Творожные пончики с кремом из варёной сгущёнки",
-              price: 17,
+              price: 18,
               desc: "220 г",
-            },
-          ],
-        },
-        {
-          id: "ev-soup",
-          title: "Суп",
-          items: [
-            {
-              id: "ev-chowder",
-              name: "Суп Чаудер с беконом и халапеньо",
-              price: 24,
-              desc: "320 г",
             },
           ],
         },
