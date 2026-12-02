@@ -83,7 +83,6 @@
         "bar-coffee": "Кофе и чай",
       },
       notes: {
-        "bar-infusions": "Ср–сб настойка дня 2=1",
         "bar-sweet": "По вашему желанию мы приготовим любой классический коктейль",
       },
     },
@@ -168,7 +167,6 @@
         "bar-coffee": "Coffee & tea",
       },
       notes: {
-        "bar-infusions": "Wed–Sat infusion of the day 2=1",
         "bar-sweet": "Any classic cocktail on request",
       },
     },
@@ -241,7 +239,6 @@
         "bar-coffee": "咖啡与茶",
       },
       notes: {
-        "bar-infusions": "周三至周六当日浸泡酒 2=1",
         "bar-sweet": "可按您的意愿调制任意经典鸡尾酒",
       },
     },
