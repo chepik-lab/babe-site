@@ -282,9 +282,11 @@
     "hot-sea": { en: "Sea-buckthorn tea, non-alc", zh: "沙棘茶（无酒精）" },
     "hot-ginger": { en: "Ginger-lemon tea, non-alc", zh: "姜柠檬茶（无酒精）" },
     "hot-grog": { en: "Spiced apple grog", zh: "香料苹果格罗格" },
-    "hot-wunsch-rasp": { en: "Raspberry Wunschpunsch", zh: "覆盆子热潘趣" },
-    "hot-wunsch-blue": { en: "Blueberry Wunschpunsch", zh: "蓝莓热潘趣" },
-    "hot-wunsch-cran": { en: "Cranberry Wunschpunsch", zh: "蔓越莓热潘趣" },
+    "hot-wunsch": {
+      en: "Raspberry / blueberry / cranberry Wunschpunsch",
+      zh: "覆盆子 / 蓝莓 / 蔓越莓热潘趣",
+    },
+    "beer-moloko": { en: "Moloko Ubezhalo", zh: "Молоко убежало" },
 
     "bar-coffee-espresso": { en: "Espresso", zh: "意式浓缩" },
     "bar-coffee-americano": { en: "Americano", zh: "美式咖啡" },

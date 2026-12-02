@@ -98,26 +98,26 @@ babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 
 
 **Коктейли · игристые**
 
-- Gin Basil Fiz (игристое с джином, базиликом и огурцом) — 23 BYN
-- Lychee Bliss (личи и просекко с воздушной пеной) — 23 BYN
-- Cranberry Bellini (игристое, клюква с ромом и цитрусом) — 23 BYN
-- Mango Lillet (манго-маракуйя с Lillet и пузырьками) — 23 BYN
+- Gin Basil Fiz (игристое с джином, базиликом и огурцом) — 25 BYN
+- Lychee Bliss (личи и просекко с воздушной пеной) — 25 BYN
+- Cranberry Bellini (игристое, клюква с ромом и цитрусом) — 25 BYN
+- Mango Lillet (манго-маракуйя с Lillet и пузырьками) — 25 BYN
 
 **Коктейли · кислые**
 
-- Gin Basil Smash (джин с базиликом и свежим лимоном) — 23 BYN
-- Aperol Sour (цитрусовый Aperol с джином и пеной) — 23 BYN
-- Mango Sour (манго-маракуйя с лёгкой горчинкой) — 23 BYN
-- Gimlet Kiwi (джин с киви и свежим лаймом) — 23 BYN
+- Gin Basil Smash (джин с базиликом и свежим лимоном) — 25 BYN
+- Aperol Sour (цитрусовый Aperol с джином и пеной) — 25 BYN
+- Mango Sour (манго-маракуйя с лёгкой горчинкой) — 25 BYN
+- Gimlet Kiwi (джин с киви и свежим лаймом) — 25 BYN
 
 **Коктейли · сладкие** — По вашему желанию мы приготовим любой классический коктейль
 
-- Blueberry Bon (бурбон с черникой и сладким миндалём) — 23 BYN
-- Mai Tai Shu (тропический ром с апельсином и лаймом) — 23 BYN
-- Layth kiwi (ром с киви, лимоном и газировкой) — 23 BYN
-- Yuzu (текила с юдзу и сладким личи) — 23 BYN
+- Blueberry Bon (бурбон с черникой и сладким миндалём) — 25 BYN
+- Mai Tai Shu (тропический ром с апельсином и лаймом) — 25 BYN
+- Layth kiwi (ром с киви, лимоном и газировкой) — 25 BYN
+- Yuzu (текила с юдзу и сладким личи) — 25 BYN
 
-**Настойки · 40 мл** — Ср–сб настойка дня 2=1
+**Настойки · 40 мл**
 
 - Смородиновая среда — 8 BYN
 - Черничный четверг — 8 BYN
@@ -141,33 +141,31 @@ babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 
 
 **Игристое**
 
-- Prosecco Extra Dry Toso (125 мл) — 20 BYN
+- Bosco Prosecco Extra Dry (125 мл) — 20 BYN
 - Cava Orlenne Brut (125 мл) — 20 BYN
 
 **Белое · 125 мл**
 
-- Riesling (Das Ist, 2025 · Germany) — 16 BYN
-- Pecorino (Tombacco, 2025 · Italy) — 16 BYN
-- Vermentino (St. Giorgio, 2025 · Italy) — 16 BYN
+- Riesling (Glausmann Reserve, 2023 · Germany) — 16 BYN
+- Pinot Grigio (Brocca, 2025 · Italy) — 16 BYN
 - Sauvignon Blanc (Cono Sur Bicicleta, 2024 · Chile) — 16 BYN
 
 **Красное · 125 мл**
 
 - Shiraz (Sand Stone, 2025 · Portugal) — 16 BYN
-- Tempranillo, Garnacha (Telmo Rodriguez LZ, 2023 · Spain) — 16 BYN
+- Tempranillo (Señorío de los Llanos, 2024 · Spain) — 16 BYN
 - Nero di Troia (Lama di Pietra, 2024 · Italy) — 16 BYN
 - Negroamaro (Luccarelli, 2024 · Italy) — 16 BYN
 
 **Пиво · бутылка**
 
 - Czech Pilsner (0.45 л) — 15 BYN
-- Mon Cher Cassis (0.45 л) — 15 BYN
-- Blanche Ma Chérie (0.45 л) — 15 BYN
-- Milk of Amnesia (0.45 л) — 15 BYN
+- Молоко убежало (0.45 л) — 15 BYN
+- Milk of Amnesia (0.5 л) — 15 BYN
 - Bowler IPA (0.5 л) — 15 BYN
-- Blue Moncky (0.45 л) — 15 BYN
+- Blue Monkey (0.5 л) — 15 BYN
 - Nut Butter Brown Ale (0.5 л) — 15 BYN
-- Moose, Just Moose (0.5 л) — 10 BYN
+- Moose, Just Moose (0.45 л · 5%) — 13 BYN
 
 **Тёплые напитки · 600 мл**
 
@@ -175,9 +173,7 @@ babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 
 - Облепиховый чай б/а — 23 BYN
 - Имбирно-лимонный чай б/а — 23 BYN
 - Грог пряный яблочный — 23 BYN
-- Вуншпунш малиновый — 23 BYN
-- Вуншпунш черничный — 23 BYN
-- Вуншпунш клюквенный — 23 BYN
+- Вуншпунш малиновый / черничный / клюквенный — 23 BYN
 
 **Напитки**
 
@@ -197,7 +193,7 @@ babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 
 
 - Captain Spiced — 14 BYN
 - Captain Morgan Black — 15 BYN
-- Captain Morgan White — 15 BYN
+- Captain Morgan White — 13 BYN
 
 **Бренди / коньяк · 40 мл**
 
