@@ -1,8 +1,8 @@
 # babe · bistro & bar — Минск
 
-> babe — уютное современное бистро смешанной кухни и бар на Калварийской 21 в Минске. Завтраки до 16:00, вечернее меню с 16:30, коктейли, вино и настойки допоздна.
+> babe — уютное современное бистро смешанной кухни и бар на Калварийской 21 в Минске. Завтраки до 16:00, вечернее меню с 16:00, коктейли, вино и настойки допоздна.
 
-babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 4 pm, evening menu from 4:30 pm, cocktails, wine and house infusions until late.
+babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 4 pm, evening menu from 4 pm, cocktails, wine and house infusions until late.
 
 ## Контакты
 
@@ -59,7 +59,7 @@ babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 
 - Творожные пончики с кремом из варёной сгущёнки — 18 BYN
 - Панкейки с шоколадным ганашем — 12 BYN
 
-### Вечернее меню (с 16:30)
+### Вечернее меню (с 16:00)
 
 **Закуски**
 

@@ -18,7 +18,7 @@
       "toast.copied": "Номер скопирован",
       "about.p1":
         "babe — уютное современное бистро смешанной кухни в приятном районе Минска. Мы собираем вкусы из опыта, который привозим с собой из разных стран: блюда, которыми хочется делиться друг с другом, и конечно искреннее гостеприимство.",
-      "about.p2.before": "Мы на Калварийской 21. Завтраки до 16:00, вечернее меню с 16:30, бар допоздна. Бронь:",
+      "about.p2.before": "Мы на Калварийской 21. Завтраки до 16:00, вечернее меню с 16:00, бар допоздна. Бронь:",
       "about.p2.mid": "или Direct в Instagram",
       "menu.back": "← На главную",
       "menu.tabs": "Карты меню",
@@ -86,7 +86,7 @@
       },
     },
     en: {
-      "meta.description": "babe — a cosy bistro & bar at Kalvariyskaya 21, Minsk. Breakfast until 4 pm, evening menu from 4:30 pm, cocktails, wine and house infusions.",
+      "meta.description": "babe — a cosy bistro & bar at Kalvariyskaya 21, Minsk. Breakfast until 4 pm, evening menu from 4 pm, cocktails, wine and house infusions.",
       "nav.menu": "Menu",
       "nav.about": "About",
       "nav.open": "Open menu",
@@ -101,7 +101,7 @@
       "about.p1":
         "babe is a cozy modern mixed-cuisine bistro in a pleasant part of Minsk. We gather flavours from the experience we bring with us from different countries: dishes made for sharing, and of course sincere hospitality.",
       "about.p2.before":
-        "We are at Kalvariyskaya 21. Breakfast until 16:00, evening menu from 16:30, bar until late. Reservations:",
+        "We are at Kalvariyskaya 21. Breakfast until 16:00, evening menu from 16:00, bar until late. Reservations:",
       "about.p2.mid": "or Instagram Direct",
       "menu.back": "← Home",
       "menu.tabs": "Menu cards",
@@ -184,7 +184,7 @@
       "about.p1":
         "babe 是一家位于明斯克宜人街区的温馨现代混合料理小馆。我们把从各国带来的体验融进味道：适合分享的菜肴，以及真诚的款待。",
       "about.p2.before":
-        "地址：Kalvariyskaya 21。早餐至 16:00，晚餐菜单自 16:30，酒吧营业至深夜。订位：",
+        "地址：Kalvariyskaya 21。早餐至 16:00，晚餐菜单自 16:00，酒吧营业至深夜。订位：",
       "about.p2.mid": "或 Instagram 私信",
       "menu.back": "← 返回首页",
       "menu.tabs": "菜单分类",

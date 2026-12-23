@@ -309,17 +309,17 @@
   const menuMeta = {
     ru: {
       "breakfast.subtitle": "10:00 – 16:00 · пн–вс",
-      "evening.subtitle": "с 16:30",
+      "evening.subtitle": "с 16:00",
       "bar.subtitle": "коктейли · вино · крепкое · кофе",
     },
     en: {
       "breakfast.subtitle": "10:00 – 16:00 · daily",
-      "evening.subtitle": "from 16:30",
+      "evening.subtitle": "from 16:00",
       "bar.subtitle": "cocktails · wine · spirits · coffee",
     },
     zh: {
       "breakfast.subtitle": "10:00 – 16:00 · 周一至周日",
-      "evening.subtitle": "16:30 起",
+      "evening.subtitle": "16:00 起",
       "bar.subtitle": "鸡尾酒 · 葡萄酒 · 烈酒 · 咖啡",
     },
   };
