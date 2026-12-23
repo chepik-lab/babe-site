@@ -34,7 +34,7 @@ const VENUE = {
     { days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], opens: "10:00", closes: "23:00" },
     { days: ["Friday", "Saturday"], opens: "10:00", closes: "23:59" },
   ],
-  hoursText: ["вс–чт 10:00–23:00", "пт–сб 10:00–24:00", "сиеста кухни 16:00–16:30"],
+  hoursText: ["вс–чт 10:00–23:00", "пт–сб 10:00–24:00"],
 };
 
 const PAGES = [
