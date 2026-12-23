@@ -4,7 +4,7 @@ window.BABE_MENU = {
     tagline: "bistro & bar",
     address: "Минск, ул. Калварийская 21",
     instagram: "https://www.instagram.com/babe_minsk/",
-    hoursNote: "Завтраки до 16:00 · Вечернее меню с 16:30",
+    hoursNote: "Завтраки до 16:00 · Вечернее меню с 16:00",
   },
 
   promos: [
@@ -128,7 +128,7 @@ window.BABE_MENU = {
     evening: {
       id: "evening",
       title: "Вечернее меню",
-      subtitle: "с 16:30",
+      subtitle: "с 16:00",
       sections: [
         {
           id: "ev-snacks",

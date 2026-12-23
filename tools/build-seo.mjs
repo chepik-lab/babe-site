@@ -17,10 +17,10 @@ const VENUE = {
   fullName: "babe · bistro & bar",
   description:
     "babe — уютное современное бистро смешанной кухни и бар на Калварийской 21 в Минске. " +
-    "Завтраки до 16:00, вечернее меню с 16:30, коктейли, вино и настойки допоздна.",
+    "Завтраки до 16:00, вечернее меню с 16:00, коктейли, вино и настойки допоздна.",
   descriptionEn:
     "babe is a cosy modern bistro & bar in Minsk (Kalvariyskaya 21): breakfast until 4 pm, " +
-    "evening menu from 4:30 pm, cocktails, wine and house infusions until late.",
+    "evening menu from 4 pm, cocktails, wine and house infusions until late.",
   street: "ул. Калварийская, 21",
   city: "Минск",
   country: "BY",
