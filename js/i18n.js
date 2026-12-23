@@ -14,7 +14,6 @@
       "hero.contacts": "Контакты",
       "hours.sunThu": "вс–чт 10:00–23:00",
       "hours.friSat": "пт–сб 10:00–24:00",
-      "hours.siesta": "Сиеста 16:00–16:30",
       "contact.address": "Калварийская 21, Минск, Беларусь",
       "toast.copied": "Номер скопирован",
       "about.p1":
@@ -97,7 +96,6 @@
       "hero.contacts": "Contacts",
       "hours.sunThu": "Sun–Thu 10:00–23:00",
       "hours.friSat": "Fri–Sat 10:00–24:00",
-      "hours.siesta": "Siesta 16:00–16:30",
       "contact.address": "Kalvariyskaya 21, Minsk, Belarus",
       "toast.copied": "Number copied",
       "about.p1":
@@ -181,7 +179,6 @@
       "hero.contacts": "联系方式",
       "hours.sunThu": "周日–周四 10:00–23:00",
       "hours.friSat": "周五–周六 10:00–24:00",
-      "hours.siesta": "Siesta 16:00–16:30",
       "contact.address": "Kalvariyskaya 21，明斯克，白俄罗斯",
       "toast.copied": "号码已复制",
       "about.p1":
